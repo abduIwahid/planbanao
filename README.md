@@ -3,7 +3,7 @@
 **Event:** MTM Hackathon '26 (Mind-to-Machine), GDG On Campus CUI Wah — Wednesday 18 November 2026.
 **Team:** AXIONS — GDG On Campus CUI Attock. Lead + presenter: Abdul Wahid.
 
-**Live web app:** https://mtm-hackathon-26.vercel.app - upload your own message pack and the same agent runs in your browser: tabbed plan, fact ledger, decision evidence, risks and recommendations, a what-if simulator, agent chat, persistent sessions and the full trace - plus a separate visual dashboard page (pinned sidebar, charts, stacked plan layers, health rings) and Landing, How it works, About, Privacy and Terms pages, all responsive with light and dark modes.
+**Live web app:** https://planbanao.vercel.app - upload your own message pack and the same agent runs in your browser: tabbed plan, fact ledger, decision evidence, risks and recommendations, a what-if simulator, agent chat, persistent sessions and the full trace - plus a separate visual dashboard page (pinned sidebar, charts, stacked plan layers, health rings) and Landing, How it works, About, Privacy and Terms pages, all responsive with light and dark modes.
 
 ## Result
 
